@@ -1,4 +1,4 @@
-# Pyrex Distribution Pro — Shared Data Contract
+# Food Distributions Pro — Shared Data Contract
 
 Version 0.1 (proposed) · Audience: web (Next.js) and mobile (Flutter) developers, backend reviewers.
 

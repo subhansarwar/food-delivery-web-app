@@ -2,7 +2,7 @@
 
 There is intentionally **no custom backend server** in this repository.
 
-Pyrex Distribution Pro uses **Supabase** (managed PostgreSQL + Auth + Storage + Realtime) as its backend, accessed directly from the Next.js app in [`../client`](../client) and, later, from the Flutter mobile app. Everything backend-related lives with the Next.js project:
+Food Distributions Pro uses **Supabase** (managed PostgreSQL + Auth + Storage + Realtime) as its backend, accessed directly from the Next.js app in [`../client`](../client) and, later, from the Flutter mobile app. Everything backend-related lives with the Next.js project:
 
 | What | Where |
 |---|---|

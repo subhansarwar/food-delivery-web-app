@@ -5,8 +5,8 @@ import type { NotificationCategory, ProductCategory } from "@/types/domain";
 export function defaultSettings(): AppSettings {
   return {
     company: {
-      name: "Pyrex Distribution",
-      legalName: "Pyrex Foodstuff Distribution LLC (Demo)",
+      name: "Food Distributions",
+      legalName: "Food Distributions Foodstuff Trading LLC (Demo)",
       trn: "100000000000003",
       phone: "+971 4 000 0000",
       email: "accounts@pyrex-demo.example",

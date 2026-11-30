@@ -39,7 +39,7 @@ function LoginForm() {
             <Truck className="size-5" />
           </span>
           <div>
-            <p className="font-semibold">Pyrex Distribution Pro</p>
+            <p className="font-semibold">Food Distributions Pro</p>
             <p className="text-xs text-emerald-400">Foodstuff distribution platform</p>
           </div>
         </div>

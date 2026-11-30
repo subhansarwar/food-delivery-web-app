@@ -11,8 +11,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Pyrex Distribution Pro",
-    template: "%s · Pyrex Distribution Pro",
+    default: "Food Distributions Pro",
+    template: "%s · Food Distributions Pro",
   },
   description: "Foodstuff distribution, van sales, fleet tracking and CRM platform (demo).",
 };

@@ -45,7 +45,7 @@ export function DataGate({ children }: { children: React.ReactNode }) {
         <Truck className="size-6" />
       </span>
       <div className="text-center">
-        <p className="text-sm font-semibold">Pyrex Distribution Pro</p>
+        <p className="text-sm font-semibold">Food Distributions Pro</p>
         <p className="mt-1 flex items-center gap-2 text-xs text-muted-foreground">
           <Loader2 className="size-3.5 animate-spin" /> Preparing demo workspace — replaying 30 days of operations…
         </p>

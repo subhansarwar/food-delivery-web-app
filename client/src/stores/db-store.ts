@@ -78,6 +78,11 @@ export const useDbStore = create<DbStore>()((set, get) => ({
         db = createSeed(new Date());
         await kvSet(KEY, db);
       }
+      // One-time rebrand of data saved before the product was renamed.
+      if (db.settings.company.name === "Pyrex Distribution") {
+        db = { ...db, settings: { ...db.settings, company: { ...db.settings.company, name: "Food Distributions", legalName: "Food Distributions Foodstuff Trading LLC (Demo)" } } };
+        await kvSet(KEY, db);
+      }
       set({ db: withAlerts(db), status: "ready" });
     } catch (e) {
       set({ status: "error", error: e instanceof Error ? e.message : String(e) });

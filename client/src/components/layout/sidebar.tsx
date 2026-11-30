@@ -85,7 +85,7 @@ export function Brand({ collapsed }: { collapsed: boolean }) {
       )}
       {!collapsed && (
         <span className="min-w-0 leading-tight">
-          <span className="block truncate text-sm font-semibold text-white">Pyrex Distribution</span>
+          <span className="block truncate text-sm font-semibold text-white">Food Distributions</span>
           <span className="block text-[11px] font-medium text-emerald-400">Pro · Demo</span>
         </span>
       )}

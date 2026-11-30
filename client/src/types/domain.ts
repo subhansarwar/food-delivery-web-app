@@ -1,5 +1,5 @@
 /**
- * Shared domain model for Pyrex Distribution Pro.
+ * Shared domain model for Food Distributions Pro.
  *
  * These types mirror the shared backend contract (docs/data-contract.md and
  * supabase/migrations). Conventions:

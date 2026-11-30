@@ -1,4 +1,4 @@
-# Pyrex Distribution Pro — web application
+# Food Distributions Pro — web application
 
 Foodstuff distribution, van sales, fleet tracking and CRM platform for a UAE distributor that currently runs on Excel. This is a **demo-ready** build: it runs entirely in the browser with realistic, relationally consistent data, and is structured so the data layer can be replaced by Supabase (PostgreSQL) without rewriting the UI.
 
